@@ -1,0 +1,68 @@
+:root {
+    --bg-color: rgb(6, 231, 6);
+    --text-color: black;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 30vw;
+    font-size: 10vh;
+    background-color: burlywood;
+    height: 15vh;
+    border: none;
+    border-radius: 5px;
+    margin-top: 5vh;
+    margin-left: 5vw;
+    margin-right: 5vw;
+    box-shadow: 0 0 15px 5px black;
+    transition: box-shadow 0.5s, background-color 0.2s;
+    user-select: none;
+}
+
+.button:active {
+    background-color: rgb(196, 166, 127);
+}
+
+.button:hover {
+    box-shadow: 0 0 15px 15px black;
+}
+
+img {
+    height: 12vh;
+}
+
+#resetwrap {
+    display: flex;
+    width: 100%;
+    justify-content: end;
+}
+
+#startwrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+body {
+    text-align: center;
+    background-color: var(--bg-color);
+    transition: 0.5s background-color;
+}
+
+h1, h3 {
+    color: var(--text-color);
+    font-family: monospace;
+    transition: 0.5s color;
+}
+
+h1 {
+    margin-top: 10vh;
+    font-size: 30vh;
+    margin-bottom: 0;
+}
+
+h3 {
+    font-size: 5vh;
+}
