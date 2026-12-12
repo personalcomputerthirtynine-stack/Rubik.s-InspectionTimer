@@ -1,1 +1,1 @@
-This stupid thingy was literally [https://cubing.net](https://cubing.net) from ![TEMU](https://shields.io)
+<p>This stupid thingy was literally <a href="https://www.inspection.cubing.net">inspection.cubing.net</a> from <img src="https://cdn.jsdelivr.net/gh/selfhst/icons/webp/temu.webp"></p>
