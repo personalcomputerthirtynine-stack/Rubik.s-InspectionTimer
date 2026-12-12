@@ -16,7 +16,7 @@ function elapseTimer() {
         centis = "0" + centis;
     }
     centiseconds.textContent = centis;
-    seconds.textContent = Math.floor(((dateNow - startTime - pausedFor) / 1000) % 60);
+    seconds.textContent = Math.floor(((dateNow - startTime - pausedFor) / 1000));
 
     if (started) {
         requestAnimationFrame(elapseTimer);
