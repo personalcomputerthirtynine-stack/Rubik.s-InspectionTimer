@@ -90,14 +90,3 @@ checkBg()
 
 startbutton.addEventListener("pointerdown", startTimer);
 resetbutton.addEventListener("pointerdown", resetTimer);
-document.addEventListener("keydown", function(e) {
-    if (event.repeat) {
-        return;
-    }
-    
-    if (e.key === " ") {
-        startTimer();
-    } else if (e.key === "Enter") {
-        ResetTimer();
-    }
-)};
