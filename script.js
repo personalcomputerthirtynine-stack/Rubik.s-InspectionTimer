@@ -48,6 +48,7 @@ function startTimer() {
 }
 
 function resetTimer() {
+    beep.play();
     if (!started) {
         pausedFor = 0;
         pausedSince = false;
