@@ -9,6 +9,14 @@ const centiseconds = document.getElementById("cen");
 const startbutton = document.getElementById("start");
 const resetbutton = document.getElementById("reset");
 
+const sound8 = new Audio('8.m4a');
+const sound12 = new Audio('12.m4a');
+const sounddnf = new Audio('17.m4a');
+
+let played8 = false;
+let played12 = false;
+let playeddnf = false;
+
 function elapseTimer() {
     dateNow = Date.now();
     var centis = Math.floor(((dateNow - startTime - pausedFor) / 10) % 100).toString();
@@ -51,13 +59,25 @@ function checkBg() {
         document.body.style.setProperty("--bg-color", "rgb(6, 231, 6)");
     } if (seconds.textContent >= 8 && seconds.textContent < 12) {
         document.body.style.setProperty("--bg-color", "rgb(202, 216, 1)");
+        if (!played8) {
+            sound8.play();
+            played8 = true;
+        }
     } if (seconds.textContent >= 12 && seconds.textContent < 15) {
         document.body.style.setProperty("--bg-color", "rgb(255, 153, 0)");
+        if (!played12) {
+            sound12.play();
+            played12 = true;
+        }
     } if (seconds.textContent >= 15 && seconds.textContent < 17) {
         document.body.style.setProperty("--bg-color", "rgb(255, 0, 0)");
     } if (seconds.textContent >= 17) {
         document.body.style.setProperty("--bg-color", "rgb(102, 0, 0)");
         document.body.style.setProperty("--text-color", "white");
+        if (!playeddnf) {
+            sounddnf.play();
+            playeddnf = true;
+        }
     } else {
         document.body.style.setProperty("--text-color", "black");
     }
