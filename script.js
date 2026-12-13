@@ -54,6 +54,9 @@ function resetTimer() {
         played8 = false;
         played12 = false;
         playeddnf = false;
+    } else {
+        document.body.style.setProperty("--bg-color", "black");
+        document.body.style.setProperty("--text-color", "white");
     }
 }
 
