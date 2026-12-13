@@ -9,9 +9,9 @@ const centiseconds = document.getElementById("cen");
 const startbutton = document.getElementById("start");
 const resetbutton = document.getElementById("reset");
 
-const sound8 = new Audio('8.mp4');
-const sound12 = new Audio('12.mp4');
-const sounddnf = new Audio('17.mp4');
+const sound8 = new Audio('8.mp3');
+const sound12 = new Audio('12.mp3');
+const sounddnf = new Audio('17.mp3');
 
 let played8 = false;
 let played12 = false;
