@@ -52,6 +52,9 @@ function resetTimer() {
         seconds.textContent = 0;
         centiseconds.textContent = "00";
     }
+    played8 = false;
+    played12 = false;
+    playeddnf = false;
 }
 
 function checkBg() {
