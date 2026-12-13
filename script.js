@@ -12,6 +12,7 @@ const resetbutton = document.getElementById("reset");
 const sound8 = new Audio('8.mp3');
 const sound12 = new Audio('12.mp3');
 const sounddnf = new Audio('17.mp3');
+const beep = new Audio('beep.mp3');
 
 let played8 = false;
 let played12 = false;
@@ -34,6 +35,7 @@ function elapseTimer() {
 }
 
 function startTimer() {
+    beep.play();
     started = !started;
     if (started) {
         if (!pausedSince) {
