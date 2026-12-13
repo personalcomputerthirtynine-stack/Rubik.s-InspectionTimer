@@ -1,6 +1,6 @@
 :root {
-    --bg-color: rgb(6, 231, 6);
-    --text-color: black;
+    --bg-color: green;
+    --text-color: white;
 }
 
 .button {
